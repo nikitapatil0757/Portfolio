@@ -433,12 +433,12 @@ a {
 }
 
 .card-code {
-    left: -85px;
+    left: -115px;
     top: 95px;
 }
 
 .card-python {
-    right: -65px;
+    right: -85px;
     bottom: 70px;
 }
 
@@ -1532,4 +1532,20 @@ a {
 
 .project-links a i {
     font-size: 15px;
+}
+
+.experience-item {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(160, 180, 210, 0.14);
+}
+
+.experience-item h4 {
+    margin-bottom: 8px;
+    color: var(--orange);
+}
+
+.experience-item p {
+    margin: 8px 0;
+    line-height: 1.6;
 }
