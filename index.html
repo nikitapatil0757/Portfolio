@@ -1,0 +1,719 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Nikita Patil — Computer Science Engineering student, developer and technology enthusiast.">
+
+    <title>Nikita Patil | Developer Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <a class="brand" href="#home">
+            <span class="brand-mark">N</span>
+            <span>Nikita<span class="accent">.</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+
+            <div class="hero-copy reveal">
+
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    OPEN TO LEARNING & OPPORTUNITIES
+                </div>
+
+                <p class="intro">Hello, I'm</p>
+
+                <h1>
+                    Nikita
+                    <span class="accent">Patil</span>
+                    <span class="period">.</span>
+                </h1>
+
+                <h2 class="hero-role">
+                    Computer Science Engineering Student
+                </h2>
+
+                <p class="hero-description">
+                    I’m passionate about building useful software,
+                    exploring Python and AI/ML, and turning ideas
+                    into practical projects.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">
+                        Explore my work <span>↗</span>
+                    </a>
+
+                    <a class="button button-ghost" href="#contact">
+                        Get in touch
+                    </a>
+                </div>
+
+                <div class="quick-facts">
+                    <div>
+                        <strong>Creative</strong>
+                        <span>Thinker</span>
+                    </div>
+
+                    <div>
+                        <strong>Curious</strong>
+                        <span>Learner</span>
+                    </div>
+
+                    <div>
+                        <strong>Passionate</strong>
+                        <span>Innovator</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Hero Image -->
+            <div class="hero-visual reveal">
+
+                <div class="photo-frame">
+
+                    <div class="photo-glow"></div>
+
+                    <img src="nikita.jpeg"
+                        alt="Nikita Patil profile"
+                        class="profile-photo"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+
+                    <div class="photo-fallback" aria-label="Profile photo placeholder">
+                        <span>NP</span>
+                        <small>ADD YOUR PHOTO</small>
+                    </div>
+
+                    <div class="photo-corner"></div>
+
+                </div>
+
+                <div class="floating-card card-code">
+                    <span class="mini-icon">&lt;/&gt;</span>
+                    <div>
+                        <strong>Code. Create. Learn.</strong>
+                        <small>One step at a time</small>
+                    </div>
+                </div>
+
+                <div class="floating-card card-python">
+                    <span class="python-mark">Py</span>
+                    <div>
+                        <strong>Python</strong>
+                        <small>Building projects</small>
+                    </div>
+                </div>
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading reveal">
+                <p class="section-kicker">GET TO KNOW ME</p>
+                <h2>About <span class="accent">me</span></h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text panel reveal">
+
+                    <p class="lead">
+                        Curious mind. Practical builder. Lifelong learner.
+                    </p>
+
+                    <p>
+                        I am a Computer Science Engineering student
+                        with a Diploma in Information Technology
+                        background. I enjoy understanding how technology
+                        works and applying what I learn through
+                        hands-on development.
+                    </p>
+
+                    <p>
+                        My current interests include software development,
+                        Python programming, databases and Artificial
+                        Intelligence / Machine Learning. I’m focused on
+                        strengthening my fundamentals while creating
+                        projects that solve real problems.
+                    </p>
+
+                    <div class="tag-row">
+                        <span>Problem solving</span>
+                        <span>Continuous learning</span>
+                        <span>Teamwork</span>
+                    </div>
+
+                </div>
+
+                <!-- Education -->
+                <div class="education-card panel reveal">
+
+                    <div class="card-topline">
+                        <span class="line-icon">▤</span>
+                        <span class="section-kicker">EDUCATION</span>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-dot"></span>
+                        <div>
+                            <h3>B.Tech – Computer Science & Engineering</h3>
+                            <p class="muted">Currently pursuing</p>
+                            <p>
+                                Building a strong foundation in computer
+                                science, programming and software development.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-dot"></span>
+                        <div>
+                            <h3>Diploma in Information Technology</h3>
+                            <p class="muted">Government Polytechnic, Kolhapur</p>
+                            <p>
+                                Completed with
+                                <strong class="accent">91.59%</strong>.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Skills Section -->
+
+<section class="section skills-section" id="skills">
+
+    <div class="section-heading reveal">
+        <p class="section-kicker">WHAT I WORK WITH</p>
+
+        <h2>
+            Skills & <span class="accent">tools</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Technologies I’ve worked with and continue to develop.
+        </p>
+    </div>
+
+    <div class="skills-grid">
+
+        <!-- Programming -->
+        <article class="skill-card panel reveal">
+
+            <div class="skill-icon">{ }</div>
+
+            <h3>Programming</h3>
+
+            <div class="skill-list">
+                <span>C</span>
+                <span>C++</span>
+                <span>Python</span>
+            </div>
+
+        </article>
+
+        <!-- Web Development -->
+        <article class="skill-card panel reveal">
+
+            <div class="skill-icon">⌘</div>
+
+            <h3>Web Development</h3>
+
+            <div class="skill-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript basics</span>
+            </div>
+
+        </article>
+
+        <!-- Database & GUI -->
+        <article class="skill-card panel reveal">
+
+            <div class="skill-icon">▦</div>
+
+            <h3>Database & GUI</h3>
+
+            <div class="skill-list">
+                <span>MySQL</span>
+                <span>SQLite</span>
+                <span>Tkinter</span>
+            </div>
+
+        </article>
+
+        <!-- Python & Data Tools -->
+        <article class="skill-card panel reveal">
+
+            <div class="skill-icon">✳</div>
+
+            <h3>Python & Data Tools</h3>
+
+            <div class="skill-list">
+                <span>NumPy</span>
+                <span>Pandas</span>
+                <span>scikit-learn</span>
+            </div>
+
+        </article>
+
+        <!-- Data Analytics -->
+        <article class="skill-card panel reveal">
+
+            <div class="skill-icon">📊</div>
+
+            <h3>Data Analytics</h3>
+
+            <div class="skill-list">
+                <span>Data Analysis</span>
+                <span>Microsoft Excel</span>
+                <span>Data Cleaning</span>
+            </div>
+
+        </article>
+
+       
+
+        <!-- AI Tools -->
+        <article class="skill-card panel reveal">
+
+            <div class="skill-icon">🤖</div>
+
+            <h3>AI Tools</h3>
+
+            <div class="skill-list">
+                <span>ChatGPT</span>
+                <span>Google Gemini</span>
+                <span>GitHub Copilot</span>
+                <span>AI-assisted coding</span>
+            </div>
+
+        </article>
+
+    </div>
+
+    <p class="skills-disclaimer">
+        Continuously exploring new technologies and improving
+        my technical and analytical skills.
+    </p>
+
+</section>
+
+        <!-- Projects Section -->
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading reveal">
+                <p class="section-kicker">SELECTED WORK</p>
+                <h2>My <span class="accent">projects</span></h2>
+                <p class="section-subtitle">
+                    A few practical projects from my development journey.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <article class="project-card panel reveal">
+
+                    <div class="project-art heart-art">
+                        <span class="art-symbol">♡</span>
+                        <span class="art-label">MACHINE LEARNING</span>
+                        <div class="pulse-line"></div>
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+                            <span>01 / ML PROJECT</span>
+                            <span class="project-status">Machine Learning Applicationt</span>
+                        </div>
+
+                        <h3>Heart Disease Prediction System</h3>
+
+                        <p>
+                            A machine learning project that predicts
+                            the likelihood of heart disease using
+                            selected health-related input features.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>scikit-learn</span>
+                            <span>Logistic Regression</span>
+                        </div>
+
+                        <p class="project-footnote">
+                            Model workflow includes data preprocessing,
+                            feature scaling and prediction.
+                        </p>
+
+                        <div class="project-links">
+                            <a href="https://github.com/nikitapatil0757/Heart-Disease-Prediction"
+                                target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                                View on GitHub
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card panel reveal">
+
+                    <div class="project-art inventory-art">
+                        <span class="art-symbol">▤</span>
+                        <span class="art-label">DESKTOP APPLICATION</span>
+
+                        <div class="inventory-bars">
+                            <i></i><i></i><i></i><i></i><i></i>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+                            <span>02 / SOFTWARE PROJECT</span>
+                            <span class="project-status">Desktop Application</span>
+                        </div>
+
+                        <h3>Inventory Management System</h3>
+
+                        <p>
+                            A desktop application to manage product
+                            stock with options to add, update, delete
+                            and search inventory records.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>MySQL</span>
+                            <span>Tkinter</span>
+                        </div>
+
+                        <p class="project-footnote">
+                            Designed to make basic stock tracking
+                            and record management easier.
+                        </p>
+
+                        <div class="project-links">
+                            <a href="https://github.com/nikitapatil0757/inventory-management-system"
+                                target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                                View on GitHub
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card panel reveal">
+
+                    <div class="project-art street-art">
+                        <span class="art-symbol">⌖</span>
+                        <span class="art-label">WEB APPLICATION</span>
+
+                        <div class="map-dots">
+                            <i></i><i></i><i></i><i></i>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+                            <span>03 / FIELD PROJECT</span>
+                            <span class="project-status">Web based</span>
+                        </div>
+
+                        <h3>Street Light Fault Reporting System</h3>
+
+                        <p>
+                            A web-based reporting system to submit
+                            streetlight faults and track their status
+                            through an admin workflow.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python Flask</span>
+                            <span>MySQL</span>
+                            <span>Leaflet</span>
+                        </div>
+
+                        <p class="project-footnote">
+                            Includes report submission, image uploads
+                            and status updates.
+                        </p>
+
+                        <div class="project-links">
+                            <a href="https://github.com/nikitapatil0757/Streetlight-Fault-Reporting-System"
+                                target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                                View on GitHub
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card panel reveal">
+
+                    <div class="project-art cravecart-art">
+                        <span class="art-symbol">🍔</span>
+                        <span class="art-label">FOOD DELIVERY APPLICATION</span>
+
+                        <div class="cravecart-design">
+                            <span>CraveCart</span>
+                            <span>Delicious food, delivered to you!</span>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+                            <span>04 / FULL STACK PROJECT</span>
+                            <span class="project-status">Mobile Application</span>
+                        </div>
+
+                        <h3>CraveCart – Food Delivery App</h3>
+
+                        <p>
+                            A food delivery application that allows users
+                            to explore food items, search dishes, manage
+                            favorites, add items to cart and complete checkout.
+                            It also supports GST-based PDF bill generation.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>MySQL</span>
+                        </div>
+
+                        <p class="project-footnote">
+                            Includes user login, food categories, cart
+                            management and PDF billing.
+                        </p>
+
+                        <div class="project-links">
+                            <a href="YOUR_CRAVECART_REPOSITORY_LINK"
+                                target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                                View on GitHub
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section experience-section" id="experience">
+
+            <div class="section-heading reveal">
+                <p class="section-kicker">MY JOURNEY</p>
+                <h2>Internship & <span class="accent">experience</span></h2>
+            </div>
+
+            <div class="experience-card panel reveal">
+
+                <div class="experience-date">
+                    <span>JUN</span>
+                    <strong>02</strong>
+                    <span>2025</span>
+                </div>
+
+                <div class="experience-details">
+                    <p class="section-kicker">INTERNSHIP</p>
+                    <h3>BITS TECHNO</h3>
+                    <p class="muted">02 June 2025 – 03 September 2025</p>
+
+                    <p>
+                        Internship experience in Python and AI/ML-related
+                        tools. Add your exact role, responsibilities,
+                        training details and outcomes from your certificate.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>AI / ML</span>
+                        <span>Technical learning</span>
+                    </div>
+                </div>
+
+                <div class="experience-mark">✦</div>
+
+            </div>
+
+            <!-- Certifications -->
+            <div class="cert-note panel reveal">
+                <span class="line-icon">✧</span>
+                <div>
+                    <h3>Learning & Development</h3>
+                    <p>
+                         Continuously learning and improving my technical skills
+                        through online courses, hands-on projects and practical
+                        training. Interested in exploring new technologies,
+                        participating in technical events and building real-world
+                        solutions.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+
+            <div class="contact-panel panel reveal">
+
+                <div>
+                    <p class="section-kicker">LET'S CONNECT</p>
+
+                    <h2>
+                        Have an idea or opportunity?
+                        <br>
+                        <span class="accent">Let's talk.</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        I’m open to learning, collaboration, internships
+                        and beginner-friendly project opportunities.
+                    </p>
+                </div>
+
+                <div class="contact-links">
+
+                    <!-- Email -->
+                    <a href="mailto:nikitap3027@gmail.com" class="contact-link">
+                        <span>✉</span>
+                        <div>
+                            <small>EMAIL</small>
+                            <strong>nikitap3027@gmail.com</strong>
+                        </div>
+                        <b>↗</b>
+                    </a>
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/nikitapatil0757"
+                        target="_blank" rel="noopener noreferrer"
+                        class="contact-link">
+                        <span><i class="fab fa-github"></i></span>
+                        <div>
+                            <small>GITHUB</small>
+                            <strong>github.com/nikitapatil0757</strong>
+                        </div>
+                        <b>↗</b>
+                    </a>
+
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/nikita-patil-626463359"
+                        target="_blank" rel="noopener noreferrer"
+                        class="contact-link">
+                        <span>in</span>
+                        <div>
+                            <small>LINKEDIN</small>
+                            <strong>Connect with me</strong>
+                        </div>
+                        <b>↗</b>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <a class="brand" href="#home">
+            <span class="brand-mark">N</span>
+            <span>Nikita<span class="accent">.</span></span>
+        </a>
+
+        <p>
+            Designed & built with curiosity.
+            <span class="accent">
+                © <span id="year"></span> Nikita Patil
+            </span>
+        </p>
+
+        <a href="#home" class="back-top">Back to top ↑</a>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
